@@ -1,2 +1,5 @@
-Welcome to the fwb-index-creator wiki!
+This is an overview of the project's main components:
+
 [[images/components.png]]
+
+
