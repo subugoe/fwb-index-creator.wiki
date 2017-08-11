@@ -1,0 +1,1 @@
+[[images/indexing-process.png]]
