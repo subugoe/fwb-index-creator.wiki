@@ -23,6 +23,7 @@ Frontend
       <h>60</h>
     </coordinates>
     <panel_attributes>symbol=component
+fg=red
 Backend
 (Solr)</panel_attributes>
     <additional_attributes/>
@@ -36,6 +37,7 @@ Backend
       <h>60</h>
     </coordinates>
     <panel_attributes>symbol=component
+fg=blue
 Importer
 (Java)</panel_attributes>
     <additional_attributes/>
@@ -72,7 +74,7 @@ indexing</panel_attributes>
       <w>160</w>
       <h>30</h>
     </coordinates>
-    <panel_attributes>lt=.&gt;</panel_attributes>
+    <panel_attributes>lt=-&gt;</panel_attributes>
     <additional_attributes>140.0;10.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>

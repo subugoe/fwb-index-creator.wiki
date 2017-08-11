@@ -22,6 +22,7 @@ Frontend</panel_attributes>
       <h>210</h>
     </coordinates>
     <panel_attributes>symbol=component
+fg=red
 Solr</panel_attributes>
     <additional_attributes/>
   </element>

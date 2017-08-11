@@ -10,6 +10,7 @@
       <h>110</h>
     </coordinates>
     <panel_attributes>symbol=component
+fg=blue
 Importer</panel_attributes>
     <additional_attributes/>
   </element>
@@ -69,6 +70,7 @@ optional</panel_attributes>
       <h>50</h>
     </coordinates>
     <panel_attributes>symbol=component
+fg=red
 Solr</panel_attributes>
     <additional_attributes/>
   </element>
