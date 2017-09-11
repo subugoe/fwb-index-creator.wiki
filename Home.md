@@ -8,4 +8,4 @@ Welcome to the fwb-index-creator wiki!
 
 * [[Searching process]]
 
-[[Indexing and Importing]]
+[[Converting and Importing]]
