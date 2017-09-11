@@ -4,7 +4,7 @@ Welcome to the fwb-index-creator wiki!
 
 [[Overview]]
 
-* [[Indexing process]]
+* [[Importing process]]
 
 * [[Searching process]]
 
