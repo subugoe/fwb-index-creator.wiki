@@ -5,3 +5,5 @@
 * [[Indexing process]]
 
 * [[Searching process]]
+
+[[Indexing and Importing]]
