@@ -6,4 +6,4 @@
 
 * [[Searching process]]
 
-[[Indexing and Importing]]
+[[Converting and Importing]]
