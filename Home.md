@@ -6,6 +6,8 @@ Welcome to the fwb-index-creator wiki!
 
 * [[Importing process]]
 
+* [[Indexing process]]
+
 * [[Searching process]]
 
 [[Converting and Importing]]
