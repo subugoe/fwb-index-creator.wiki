@@ -1,4 +1,4 @@
-[[Overview]] <- Indexing process -> [[Searching process]]
+[[Overview]] <- Importing process -> [[Indexing process]]
 
 
 [[images/importing-process.png]]
