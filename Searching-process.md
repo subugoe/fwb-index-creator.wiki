@@ -1,4 +1,4 @@
-[[Indexing process]] <- Searching process -> ?
+[[Indexing process]] <- Searching process -> [[Indexing and Importing]]
 
 
 [[images/searching-process.png]]
