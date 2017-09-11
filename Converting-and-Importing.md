@@ -1,1 +1,1 @@
-bla
+[[images/importing-details.png]]
