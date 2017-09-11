@@ -2,7 +2,7 @@
 
 [[Overview]]
 
-* [[Indexing process]]
+* [[Importing process]]
 
 * [[Searching process]]
 
