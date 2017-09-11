@@ -59,11 +59,11 @@ searching</panel_attributes>
     <coordinates>
       <x>420</x>
       <y>80</y>
-      <w>110</w>
+      <w>120</w>
       <h>110</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
-indexing</panel_attributes>
+importing</panel_attributes>
     <additional_attributes>60.0;90.0;10.0;10.0</additional_attributes>
   </element>
   <element>
