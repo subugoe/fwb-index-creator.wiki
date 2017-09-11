@@ -1,4 +1,4 @@
-[[Home]] <- Overview -> [[Indexing process]] 
+[[Home]] <- Overview -> [[Importing process]] 
 
 
 This section shows a high-level, architectural view of the project. The subsections go a little bit more into details of the involved processes.
