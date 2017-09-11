@@ -1,4 +1,4 @@
-[[Home]] <- -> [[Indexing process]] 
+[[Home]] <- Overview -> [[Indexing process]] 
 
 
 This section shows a high-level, architectural view of the project. The subsections go a little bit more into details of the involved processes.
