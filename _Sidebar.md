@@ -10,8 +10,10 @@
 
 * [[Searching process]]
 
-[[Converting and Importing]]
+[[System components]]
 
-[[Indexing in Solr]]
+* [[Importer]]
 
-[[Searching]]
+* [[Solr]]
+** [[Indexing]]
+** [[Searching]]
