@@ -2,7 +2,7 @@
 
 [[Overview]]
 
-[[Processes]]
+Processes
 
 * [[Importing process]]
 
@@ -10,7 +10,7 @@
 
 * [[Searching process]]
 
-[[System components]]
+System components
 
 * [[Importer]]
 
