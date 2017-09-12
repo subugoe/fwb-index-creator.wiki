@@ -16,6 +16,6 @@
 
 * [[Solr]]
 
- * [[Indexing]]
+ ** [[Indexing]]
 
- * [[Searching]]
+ ** [[Searching]]
