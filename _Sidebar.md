@@ -15,5 +15,7 @@
 * [[Importer]]
 
 * [[Solr]]
+
 ** [[Indexing]]
+
 ** [[Searching]]
