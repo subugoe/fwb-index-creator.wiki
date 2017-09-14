@@ -14,6 +14,8 @@ System components
 
 * [[Importer]]
 
+  * [[Importer interfaces]]
+
 * [[Solr]]
 
   * [[Indexing]]
