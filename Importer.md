@@ -10,4 +10,6 @@ The Importer executes several steps:
 
 * (Not shown in the diagram) Next, the generated HTML blocks are read from the Solr XML files in the temporary directory. The text of the blocks is compared to the text in the original TEI files. This step is there purely for testing purposes.
 
-* 
+* (Not shown in the diagram) The Solr core is being prepared for the import. All the data in the core is deleted and the core is reloaded.
+
+* All the generated Solr XML files are sent via HTTP to Solr.
