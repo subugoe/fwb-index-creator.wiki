@@ -14,6 +14,6 @@ The Importer executes several steps:
 
 * All the generated Solr XML files are sent via HTTP to Solr, into the "offline" core.
 
-* (Not shown in the diagram) The Importer executes some basic test queries on the Solr to make sure that the Solr index has been created successfully.
+* (Not shown in the diagram) The Importer executes some basic test queries on the Solr core to make sure that the Solr index has been created successfully.
 
 * (Not shown in the diagram) Finally, the "online" core and the "offline" core are swapped, so that now the newly imported data can be consumed by the frontend.
