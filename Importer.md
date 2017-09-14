@@ -17,3 +17,5 @@ The Importer executes several steps:
 * (Not shown in the diagram) The Importer executes some basic test queries on the Solr core to make sure that the Solr index has been created successfully.
 
 * (Not shown in the diagram) Finally, the "online" core and the "offline" core are swapped, so that now the newly imported data can be consumed by the frontend.
+
+During the whole import process, the Importer generates a log file. Optionally, if you enter an email address (or several, separated by comma or semicolon), then the Importer sends out the contents of the log file.
