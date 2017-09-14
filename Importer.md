@@ -10,6 +10,10 @@ The Importer executes several steps:
 
 * (Not shown in the diagram) Next, the generated HTML blocks are read from the Solr XML files in the temporary directory. The text of the blocks is compared to the text in the original TEI files. This step is there purely for testing purposes.
 
-* (Not shown in the diagram) The Solr core is being prepared for the import. All the data in the core is deleted and the core is reloaded.
+* (Not shown in the diagram) The Solr core is being prepared for the import. All the data in the core is deleted and the core is reloaded. This core is an "offline" core, i. e., its data is not shown in the frontend. The "online" core remains untouched in this step.
 
-* All the generated Solr XML files are sent via HTTP to Solr.
+* All the generated Solr XML files are sent via HTTP to Solr, into the "offline" core.
+
+* (Not shown in the diagram) The Importer executes some basic test queries on the Solr to make sure that the Solr index has been created successfully.
+
+* (Not shown in the diagram) Finally, the "online" core and the "offline" core are swapped, so that now the newly imported data can be consumed by the frontend.
