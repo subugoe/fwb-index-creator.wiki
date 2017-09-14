@@ -1,4 +1,4 @@
-[[Searching process]] <- Converting and Importing -> 
+[[Searching process]] <- Importer -> 
 
 [[images/importing-details.png]]
 
