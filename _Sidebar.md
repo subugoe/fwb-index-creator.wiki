@@ -16,6 +16,10 @@ System components
 
   * [[Importer interfaces]]
 
+  * [[Excel converter]]
+
+  * [[XSLT (TEI converter)]]
+
 * [[Solr]]
 
   * [[Indexing]]
