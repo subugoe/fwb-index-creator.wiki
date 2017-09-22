@@ -14,7 +14,7 @@ System components
 
 * [[Importer]]
 
-  * [[Importer interfaces]]
+  * [[Importer internals]]
 
   * [[Excel converter]]
 
