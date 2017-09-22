@@ -8,5 +8,5 @@ The web UI of the Importer is easy to use, because it basically consists of text
 
 The ease of use comes with a price. The web interface has to be configured up-front to fixed values. For example, local directories, Solr connection data, Git connection data, or mail server data are hidden in configuration files and cannot be changed from the web interface. Furthermore, all the import steps (converting, testing, uploading, etc.) are always executed, even though you might want to just quickly upload the previously converted files.
 
-** Commandline interface
+## Commandline interface
 
