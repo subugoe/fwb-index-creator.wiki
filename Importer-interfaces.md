@@ -11,3 +11,5 @@ The ease of use comes with a price. The web interface has to be configured up-fr
 ## Commandline interface
 
 The commandline interface is more flexible than the web interface, but is harder to use. In general, you deliver paths to local directories (input, output), the path to the Excel file containing bibliography entries, Solr URL and other Solr infos, and the Importer does its job. The log messages are printed directly to the standard output (STDOUT). There are no configuration files, since all the necessary information is given as commandline arguments. The commandline interface tool cannot deal with git nor with mail delivery, so those are things that you have to do yourself. One advantage of this interface is that you can run only one or some specified steps of the import process. Also, you can run it on any system with a Java installation and don't need a web server, a free network port, or a web browser to use it.
+
+To get more information on the exact syntax, run the tool with the '-help' option.
